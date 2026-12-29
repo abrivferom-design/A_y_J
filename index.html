@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuestros recuerdos</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="style.css">
+<script defer src="script.js"></script>
+<body>
+<div id="gate">
+ <div class="lineup">
+  <svg class="thread" preserveAspectRatio="none" viewBox="0 0 1000 100"><path vector-effect="non-scaling-stroke" d="M-1 3 Q500 183 1001 3"/></svg>
+  <div class="souvenir left" aria-hidden="true"><span class="sample photo"></span><i>tú</i></div>
+  <div class="souvenir right" aria-hidden="true"><span class="sample photo"></span><i>yo</i></div>
+  <form id="entry">
+   <svg class="letter" viewBox="0 0 112 78" aria-hidden="true">
+    <g transform="rotate(-8 55 38)" stroke="#694739" stroke-width="2">
+    <rect x="21" y="17" width="70" height="47" rx="3" fill="#ffe9d7"/>
+    <path d="M22 63L50 40M90 63L62 40" stroke="#c68c72"/>
+    <path d="M22 19L56 45 90 19" fill="#fff9ed"/>
+    <path fill="#c44c49" stroke="#a04136" d="M56 54C32 38 52 31 56 41C62 30 79 39 56 54Z"/>
+    </g><path stroke="#cd9441" stroke-width="2.6" d="M11 9v16M4 17h14M101 51v16m-7-8h14M96 6l5-5m0 12 8-1"/>
+   </svg>
+   <div class="kicker">Nuestros recuerdos</div>
+   <h1><label for="pin">Cuando nos hicimos novios</label></h1>
+   <div class="field">
+    <input id="pin" aria-label="Contraseña" type="password" inputmode="numeric" maxlength="7" placeholder="Contraseña" autocomplete="off" required>
+    <button type="button" id="eye" aria-label="Mostrar contraseña" aria-pressed="false"><svg viewBox="0 0 24 24"><path d="M2 12Q12 -2 22 12Q12 26 2 12Z"/><circle cx="12" cy="12" r="3"/><path class="slash" d="M3 3L21 21"/></svg></button>
+   </div>
+   <button id="enter">Abrir el álbum <svg viewBox="0 0 24 24"><path d="M12 21C-10 7 8 -2 12 8C16 -2 34 7 12 21Z"/></svg></button>
+   <div role="status" id="msg"></div>
+  </form>
+ </div>
+</div>
+<div id="album" hidden>
+<header>
+ <div class="heading">
+ <svg viewBox="0 0 52 48" class="rays"><path d="M38 30L10 19M42 20L31 4M34 40L16 42"/></svg>
+ <h1>Nuestros recuerdos</h1>
+ <svg viewBox="0 0 60 60" class="love"><path d="M23 52C20 45 -6 12 9 7Q21 2 26 25C38 -4 66 8 49 27Q40 38 23 52L31 42"/></svg>
+ </div>
+ <p id="count" aria-live="polite">Cargando…</p>
+ <nav>
+ <button id="mix" title="Mezclar fotos" aria-label="Mezclar fotos"><svg viewBox="0 0 24 24"><path d="M3 6h2C11 6 13 18 18 18h3m-3-3 3 3-3 3M3 18h2q3 0 5-4m4-5q2-3 4-3h3m-3-3 3 3-3 3"/></svg></button>
+ <button id="expand" title="Pantalla completa" aria-label="Pantalla completa"><svg viewBox="0 0 24 24"><path d="M4 10V4h6m4 0h6v6m0 4v6h-6m-4 0H4v-6"/></svg></button>
+ <button id="lock" title="Cerrar álbum" aria-label="Cerrar álbum"><svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="11" rx="2"/><path d="M8 10V7a4 4 0 018 0v3M12 15v2"/></svg></button>
+</nav>
+<label id="select" hidden>Elegir fotos<input id="picker" type="file" multiple accept="image/*"></label>
+</header>
+<main></main>
+<footer><button id="top">↑ Volver al inicio</button><p id="note"></p></footer>
+<dialog aria-label="Fotografía ampliada">
+<button id="close" aria-label="Cerrar">×</button>
+<button id="prev" aria-label="Anterior">‹</button>
+<div id="large"></div>
+<button id="next" aria-label="Siguiente">›</button>
+<p id="position"></p>
+</dialog>
+</div>
+</body>
+</html>
